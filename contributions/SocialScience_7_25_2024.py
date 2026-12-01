@@ -1,6 +1,6 @@
 # Run these lines in terminal
 # python --version
-# pip install inferactively-pymdp
+# pip install "inferactively-pymdp<1.0"  # pymdp 1.0 (JAX) removed the NumPy API used below
 # # Alternative: directly pull from github (sophisticated inference and other updates)
 # !git clone https://github.com/infer-actively/pymdp.git
 # %cd pymdp
